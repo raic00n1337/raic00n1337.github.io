@@ -17,7 +17,7 @@
    "core_terms": [
     "drone detection"
    ],
-   "score_raw": 19.73,
+   "score_raw": 19.62,
    "score": 26,
    "corroboration": 2,
    "also_in": [
@@ -49,7 +49,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 18.63,
+   "score_raw": 18.52,
    "score": 19,
    "corroboration": 1,
    "also_in": [],
@@ -83,7 +83,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 24.18,
+   "score_raw": 24.04,
    "score": 24,
    "corroboration": 1,
    "also_in": [],
@@ -115,7 +115,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 26.84,
+   "score_raw": 26.69,
    "score": 39,
    "corroboration": 3,
    "also_in": [
@@ -147,8 +147,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 18.57,
-   "score": 19,
+   "score_raw": 18.46,
+   "score": 18,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-27T15:28:09.148482+00:00",
@@ -177,8 +177,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 18.57,
-   "score": 19,
+   "score_raw": 18.46,
+   "score": 18,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-27T15:28:08.990561+00:00",
@@ -212,8 +212,8 @@
     "c-uas",
     "counter-drone"
    ],
-   "score_raw": 53.62,
-   "score": 72,
+   "score_raw": 53.32,
+   "score": 71,
    "corroboration": 9,
    "also_in": [
     "Google News EN – C-UAS contracts",
@@ -276,7 +276,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 18.19,
+   "score_raw": 18.09,
    "score": 18,
    "corroboration": 1,
    "also_in": [],
@@ -344,8 +344,8 @@
    "core_terms": [
     "counter-uas"
    ],
-   "score_raw": 23.55,
-   "score": 24,
+   "score_raw": 23.42,
+   "score": 23,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-26T14:59:43.605860+00:00",
@@ -408,7 +408,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 18.03,
+   "score_raw": 17.93,
    "score": 18,
    "corroboration": 1,
    "also_in": [],
@@ -438,7 +438,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 17.93,
+   "score_raw": 17.83,
    "score": 18,
    "corroboration": 1,
    "also_in": [],
@@ -468,7 +468,7 @@
    "core_terms": [
     "c-uas"
    ],
-   "score_raw": 14.31,
+   "score_raw": 14.23,
    "score": 14,
    "corroboration": 1,
    "also_in": [],
@@ -600,7 +600,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 22.32,
+   "score_raw": 22.21,
    "score": 22,
    "corroboration": 1,
    "also_in": [],
@@ -630,7 +630,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 17.65,
+   "score_raw": 17.56,
    "score": 18,
    "corroboration": 1,
    "also_in": [],
@@ -638,6 +638,40 @@
    "ai_review": null,
    "verdict": {
     "kern": "Sonstiges – kein erkennbarer Bezug zu unseren Schutzobjekten.",
+    "bedeutung": "Kein Handlungsbedarf erkennbar.",
+    "einstufung": "beobachten",
+    "konfidenz": "regelbasiert"
+   }
+  },
+  {
+   "id": "7d6a3f72d2394690",
+   "title": "General Cherry reaches final of US Fly Away Kit counter-drone programme",
+   "summary": "General Cherry reaches final of US Fly Away Kit counter-drone programme Defender Media",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42Umo1d2ozdHJmWjUxLVFJSWRkTjNBYi1fUkxPSVY2VlliWWZBSFk5NzN5M2E5R0JhSWQ1cG1Jei1fUEdBUm9jbHI4NTFYakdWSWVhQnh4ZW92RjZBdnd6Qi1fVQ?oc=5",
+   "source": "Google News EN – Counter-UAS",
+   "source_weight": 0.85,
+   "published": "2026-12-25T08:00:00+00:00",
+   "category": "Programme & Verbände",
+   "region": "World",
+   "categories": [
+    "Programme & Verbände"
+   ],
+   "vendors": [],
+   "business_tags": [],
+   "signals": [
+    "programm"
+   ],
+   "core_terms": [
+    "counter-drone"
+   ],
+   "score_raw": 22.16,
+   "score": 22,
+   "corroboration": 1,
+   "also_in": [],
+   "first_seen": "2026-12-27T20:46:49.322077+00:00",
+   "ai_review": null,
+   "verdict": {
+    "kern": "Programme & Verbände – kein erkennbarer Bezug zu unseren Schutzobjekten.",
     "bedeutung": "Kein Handlungsbedarf erkennbar.",
     "einstufung": "beobachten",
     "konfidenz": "regelbasiert"
@@ -664,7 +698,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 29.7,
+   "score_raw": 29.54,
    "score": 48,
    "corroboration": 8,
    "also_in": [
@@ -700,8 +734,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 29.51,
-   "score": 42,
+   "score_raw": 29.35,
+   "score": 41,
    "corroboration": 4,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -798,7 +832,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 18.43,
+   "score_raw": 18.34,
    "score": 30,
    "corroboration": 6,
    "also_in": [
@@ -834,8 +868,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 22.6,
-   "score": 23,
+   "score_raw": 22.49,
+   "score": 22,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-24T19:32:56.382480+00:00",
@@ -864,7 +898,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 17.4,
+   "score_raw": 17.31,
    "score": 17,
    "corroboration": 1,
    "also_in": [],
@@ -970,7 +1004,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 29.31,
+   "score_raw": 29.15,
    "score": 35,
    "corroboration": 4,
    "also_in": [
@@ -1007,8 +1041,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 25.74,
-   "score": 26,
+   "score_raw": 25.12,
+   "score": 25,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-24T19:32:56.388226+00:00",
@@ -1067,8 +1101,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 18.14,
-   "score": 18,
+   "score_raw": 17.24,
+   "score": 17,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-24T19:32:56.368179+00:00",
@@ -1101,8 +1135,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 27.62,
-   "score": 28,
+   "score_raw": 27.48,
+   "score": 27,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-24T19:32:56.161771+00:00",
@@ -1203,7 +1237,7 @@
    "core_terms": [
     "counter-uas"
    ],
-   "score_raw": 33.36,
+   "score_raw": 33.19,
    "score": 51,
    "corroboration": 9,
    "also_in": [
@@ -1239,7 +1273,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 29.24,
+   "score_raw": 29.09,
    "score": 41,
    "corroboration": 3,
    "also_in": [
@@ -1335,7 +1369,7 @@
    "core_terms": [
     "counter drone"
    ],
-   "score_raw": 18.27,
+   "score_raw": 18.17,
    "score": 24,
    "corroboration": 2,
    "also_in": [
@@ -1367,7 +1401,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 17.22,
+   "score_raw": 17.13,
    "score": 17,
    "corroboration": 1,
    "also_in": [],
@@ -1569,6 +1603,36 @@
    }
   },
   {
+   "id": "317b1e1052339014",
+   "title": "482d Fighter Wing advances counter-drone capabilities ahead of G20 Summit",
+   "summary": "482d Fighter Wing advances counter-drone capabilities ahead of G20 Summit Air Force Reserve Command (.mil)",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSnl4c0lFT0FPVzY0MlhtWDJOVFJFZVRzMzJEMnRwQ3BsQUlmODhkSHBQb2t0MlB4QlZHWWtibXNrYUQ1ZVAwaDlvN20zV05nUDNBNVlTeXR3aEpzeWpkdUZtbjZ3VndhM0RCZGlhbTBhcFc1V0xRMkNUdnN3SUFVMDNURHFBM2Q2NEk4SHVRN2Vic3ZudEdNS3Ryc3VlS1g1MjdlNkFPa3JqU0VTeXBpd3gtVzFUUEcxY1pFMUs1T0dEaTdsVUxheTBUYWpQa0Jr?oc=5",
+   "source": "Google News EN – Counter-UAS",
+   "source_weight": 0.85,
+   "published": "2026-12-23T20:54:03+00:00",
+   "category": "Sonstiges",
+   "region": "World",
+   "categories": [],
+   "vendors": [],
+   "business_tags": [],
+   "signals": [],
+   "core_terms": [
+    "counter-drone"
+   ],
+   "score_raw": 16.97,
+   "score": 23,
+   "corroboration": 2,
+   "also_in": [],
+   "first_seen": "2026-12-27T20:46:49.289996+00:00",
+   "ai_review": null,
+   "verdict": {
+    "kern": "Sonstiges – kein erkennbarer Bezug zu unseren Schutzobjekten; von 2 Quellen gemeldet.",
+    "bedeutung": "Kein Handlungsbedarf erkennbar.",
+    "einstufung": "beobachten",
+    "konfidenz": "regelbasiert"
+   }
+  },
+  {
    "id": "3a24793e6da30fcb",
    "title": "News - 482d Fighter Wing advances counter-drone capabilities ahead of G20 Summit",
    "summary": "News - 482d Fighter Wing advances counter-drone capabilities ahead of G20 Summit DVIDS",
@@ -1615,7 +1679,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 17.01,
+   "score_raw": 16.93,
    "score": 17,
    "corroboration": 1,
    "also_in": [],
@@ -1681,7 +1745,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 23.0,
+   "score_raw": 22.89,
    "score": 29,
    "corroboration": 2,
    "also_in": [
@@ -1745,14 +1809,16 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 17.98,
-   "score": 18,
-   "corroboration": 1,
-   "also_in": [],
+   "score_raw": 17.89,
+   "score": 24,
+   "corroboration": 2,
+   "also_in": [
+    "Google News EN – Counter-UAS"
+   ],
    "first_seen": "2026-12-27T15:28:09.390388+00:00",
    "ai_review": null,
    "verdict": {
-    "kern": "Sonstiges – kein erkennbarer Bezug zu unseren Schutzobjekten.",
+    "kern": "Sonstiges – kein erkennbarer Bezug zu unseren Schutzobjekten; von 2 Quellen gemeldet.",
     "bedeutung": "Kein Handlungsbedarf erkennbar.",
     "einstufung": "beobachten",
     "konfidenz": "regelbasiert"
@@ -1779,8 +1845,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 28.65,
-   "score": 35,
+   "score_raw": 28.5,
+   "score": 34,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -1811,7 +1877,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 17.95,
+   "score_raw": 17.86,
    "score": 18,
    "corroboration": 2,
    "also_in": [
@@ -1863,6 +1929,42 @@
    }
   },
   {
+   "id": "43d85cffaf28c615",
+   "title": "RFCORE Strengthens Its Leadership in South Korea's Counter-UAS Radar Market with Major Border Security Contract",
+   "summary": "RFCORE Strengthens Its Leadership in South Korea's Counter-UAS Radar Market with Major Border Security Contract Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSWJrMGxpNFpoVzhlTXJwdXVrcnZoTE1QNUFsSmhVWTZ2VUNiQmtUWmVEMHRoemY3bUpNa1lkcVI1R05mSlE3N1pjUVN2NjhjMXU3dktHOFFYclBNMlNmUGlkdEZDd0MwWW1xTlFNWG1uWkc4b1lqWFQyeExtNWZBUE53VEJyYWdQLUZjTVY0WWN6eXpUTE10UEtveDFXUEF6SEM3QXJR?oc=5",
+   "source": "Google News EN – Counter-UAS",
+   "source_weight": 0.85,
+   "published": "2026-12-23T14:00:00+00:00",
+   "category": "Beschaffung & Aufträge",
+   "region": "World",
+   "categories": [
+    "Beschaffung & Aufträge",
+    "Technologie & Produkte"
+   ],
+   "vendors": [],
+   "business_tags": [],
+   "signals": [
+    "contract",
+    "radar"
+   ],
+   "core_terms": [
+    "counter-uas"
+   ],
+   "score_raw": 38.03,
+   "score": 38,
+   "corroboration": 1,
+   "also_in": [],
+   "first_seen": "2026-12-27T20:46:49.344727+00:00",
+   "ai_review": null,
+   "verdict": {
+    "kern": "Beschaffung & Aufträge – kein erkennbarer Bezug zu unseren Schutzobjekten.",
+    "bedeutung": "Kein Handlungsbedarf erkennbar.",
+    "einstufung": "beobachten",
+    "konfidenz": "regelbasiert"
+   }
+  },
+  {
    "id": "92a33d84f864178d",
    "title": "PLA heavy-equipment transport unit conducts counter-drone defense drills, takes on other battlefield challenges",
    "summary": "PLA heavy-equipment transport unit conducts counter-drone defense drills, takes on other battlefield challenges Global Times",
@@ -1880,8 +1982,8 @@
     "counter-drone",
     "drone defense"
    ],
-   "score_raw": 15.55,
-   "score": 16,
+   "score_raw": 15.47,
+   "score": 15,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-23T19:37:52.402803+00:00",
@@ -2016,8 +2118,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 54.84,
-   "score": 67,
+   "score_raw": 54.56,
+   "score": 61,
    "corroboration": 3,
    "also_in": [
     "Google News EN – C-UAS contracts",
@@ -2053,7 +2155,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 41.12,
+   "score_raw": 40.92,
    "score": 47,
    "corroboration": 3,
    "also_in": [
@@ -2242,7 +2344,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 16.67,
+   "score_raw": 16.59,
    "score": 17,
    "corroboration": 1,
    "also_in": [],
@@ -2313,7 +2415,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 28.74,
+   "score_raw": 28.6,
    "score": 29,
    "corroboration": 1,
    "also_in": [],
@@ -2347,7 +2449,7 @@
    "core_terms": [
     "anti-drone"
    ],
-   "score_raw": 27.84,
+   "score_raw": 27.71,
    "score": 34,
    "corroboration": 2,
    "also_in": [
@@ -2383,7 +2485,7 @@
    "core_terms": [
     "counter drone"
    ],
-   "score_raw": 28.05,
+   "score_raw": 27.92,
    "score": 28,
    "corroboration": 2,
    "also_in": [
@@ -2543,7 +2645,7 @@
    "core_terms": [
     "anti-drone"
    ],
-   "score_raw": 16.89,
+   "score_raw": 16.51,
    "score": 17,
    "corroboration": 1,
    "also_in": [],
@@ -2577,7 +2679,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 20.94,
+   "score_raw": 20.84,
    "score": 21,
    "corroboration": 1,
    "also_in": [],
@@ -2614,7 +2716,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 37.03,
+   "score_raw": 36.85,
    "score": 43,
    "corroboration": 2,
    "also_in": [
@@ -2686,8 +2788,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 27.96,
-   "score": 34,
+   "score_raw": 27.82,
+   "score": 40,
    "corroboration": 4,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -2822,7 +2924,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 32.99,
+   "score_raw": 32.83,
    "score": 39,
    "corroboration": 2,
    "also_in": [
@@ -2888,7 +2990,7 @@
    "core_terms": [
     "c-uas"
    ],
-   "score_raw": 27.68,
+   "score_raw": 27.55,
    "score": 28,
    "corroboration": 2,
    "also_in": [
@@ -2929,8 +3031,8 @@
    "core_terms": [
     "counter drone"
    ],
-   "score_raw": 75.59,
-   "score": 76,
+   "score_raw": 75.23,
+   "score": 75,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -2961,7 +3063,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 17.49,
+   "score_raw": 17.4,
    "score": 17,
    "corroboration": 2,
    "also_in": [
@@ -2997,7 +3099,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 20.84,
+   "score_raw": 20.74,
    "score": 21,
    "corroboration": 2,
    "also_in": [],
@@ -3032,7 +3134,7 @@
     "counter-drone",
     "drone defence"
    ],
-   "score_raw": 26.83,
+   "score_raw": 26.7,
    "score": 45,
    "corroboration": 4,
    "also_in": [],
@@ -3135,8 +3237,8 @@
     "drohnenabwehr",
     "drohnenabwehrsystem"
    ],
-   "score_raw": 43.51,
-   "score": 44,
+   "score_raw": 43.3,
+   "score": 43,
    "corroboration": 3,
    "also_in": [
     "Google News DE – Beschaffung/Recht",
@@ -3232,7 +3334,7 @@
    "core_terms": [
     "counter-uas"
    ],
-   "score_raw": 16.49,
+   "score_raw": 16.41,
    "score": 16,
    "corroboration": 1,
    "also_in": [],
@@ -3292,8 +3394,8 @@
    "core_terms": [
     "counter drone"
    ],
-   "score_raw": 18.11,
-   "score": 18,
+   "score_raw": 16.37,
+   "score": 16,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-22T12:43:17.697772+00:00",
@@ -3322,7 +3424,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 10.63,
+   "score_raw": 10.57,
    "score": 17,
    "corroboration": 2,
    "also_in": [
@@ -3428,7 +3530,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 24.99,
+   "score_raw": 24.87,
    "score": 25,
    "corroboration": 1,
    "also_in": [],
@@ -3554,7 +3656,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 17.26,
+   "score_raw": 17.18,
    "score": 35,
    "corroboration": 6,
    "also_in": [
@@ -3654,7 +3756,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 16.29,
+   "score_raw": 16.21,
    "score": 16,
    "corroboration": 1,
    "also_in": [],
@@ -3750,7 +3852,7 @@
    "core_terms": [
     "counter drone"
    ],
-   "score_raw": 27.46,
+   "score_raw": 27.33,
    "score": 33,
    "corroboration": 2,
    "also_in": [
@@ -3957,8 +4059,8 @@
     "counter-drone",
     "interceptor drone"
    ],
-   "score_raw": 29.52,
-   "score": 30,
+   "score_raw": 29.38,
+   "score": 29,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-21T21:42:32.177187+00:00",
@@ -3995,8 +4097,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 38.78,
-   "score": 39,
+   "score_raw": 38.6,
+   "score": 45,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -4031,7 +4133,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 27.39,
+   "score_raw": 27.26,
    "score": 33,
    "corroboration": 2,
    "also_in": [
@@ -4164,7 +4266,7 @@
    "core_terms": [
     "c-uas"
    ],
-   "score_raw": 16.2,
+   "score_raw": 16.13,
    "score": 22,
    "corroboration": 2,
    "also_in": [],
@@ -4194,7 +4296,7 @@
    "core_terms": [
     "counter-uas"
    ],
-   "score_raw": 16.2,
+   "score_raw": 16.12,
    "score": 16,
    "corroboration": 1,
    "also_in": [],
@@ -4948,7 +5050,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 39.4,
+   "score_raw": 39.22,
    "score": 39,
    "corroboration": 3,
    "also_in": [
@@ -5050,7 +5152,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 24.12,
+   "score_raw": 24.02,
    "score": 24,
    "corroboration": 1,
    "also_in": [],
@@ -5374,8 +5476,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 26.77,
-   "score": 27,
+   "score_raw": 26.12,
+   "score": 26,
    "corroboration": 4,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -5406,7 +5508,7 @@
    "core_terms": [
     "drone defense"
    ],
-   "score_raw": 16.46,
+   "score_raw": 16.39,
    "score": 16,
    "corroboration": 2,
    "also_in": [
@@ -5474,8 +5576,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 15.53,
-   "score": 16,
+   "score_raw": 15.47,
+   "score": 15,
    "corroboration": 2,
    "also_in": [],
    "first_seen": "2026-12-19T14:20:03.362681+00:00",
@@ -5674,7 +5776,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 25.81,
+   "score_raw": 25.7,
    "score": 32,
    "corroboration": 2,
    "also_in": [
@@ -5792,6 +5894,40 @@
    }
   },
   {
+   "id": "f22867da703d2536",
+   "title": "Ondas Shares Gain as DZYNE Technologies Wins $500 Million Army Counter-Drone Contract",
+   "summary": "Ondas Shares Gain as DZYNE Technologies Wins $500 Million Army Counter-Drone Contract BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSaXNVNl9IQlA1YUlFc05mQnNIdHo5MnpMcVpyRGV6emtHRzJqQ3R5bnN1M2dnNC1abFpId01jUkdkTi15eFg2N2NWOTVRcVo1N2RMcmM4NWx5TUZBZFZudzVlYnhhYXJZNXpYbzQ2VmxKUVBjRWc?oc=5",
+   "source": "Google News EN – C-UAS contracts",
+   "source_weight": 0.9,
+   "published": "2026-12-18T15:05:00+00:00",
+   "category": "Beschaffung & Aufträge",
+   "region": "World",
+   "categories": [
+    "Beschaffung & Aufträge"
+   ],
+   "vendors": [],
+   "business_tags": [],
+   "signals": [
+    "contract"
+   ],
+   "core_terms": [
+    "counter-drone"
+   ],
+   "score_raw": 25.68,
+   "score": 44,
+   "corroboration": 4,
+   "also_in": [],
+   "first_seen": "2026-12-27T20:46:49.518289+00:00",
+   "ai_review": null,
+   "verdict": {
+    "kern": "Beschaffung & Aufträge – kein erkennbarer Bezug zu unseren Schutzobjekten; von 4 Quellen gemeldet.",
+    "bedeutung": "Kein Handlungsbedarf erkennbar.",
+    "einstufung": "beobachten",
+    "konfidenz": "regelbasiert"
+   }
+  },
+  {
    "id": "e2e4f411ce103b30",
    "title": "TSA Awards AI Coding Startup Cognition $10M No-Bid Counter-Drone Deal",
    "summary": "TSA Awards AI Coding Startup Cognition $10M No-Bid Counter-Drone Deal DroneXL",
@@ -5840,7 +5976,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 16.16,
+   "score_raw": 16.1,
    "score": 16,
    "corroboration": 1,
    "also_in": [],
@@ -6054,7 +6190,7 @@
    "core_terms": [
     "counter-uas"
    ],
-   "score_raw": 24.27,
+   "score_raw": 24.17,
    "score": 24,
    "corroboration": 2,
    "also_in": [
@@ -6556,8 +6692,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 40.43,
-   "score": 58,
+   "score_raw": 40.27,
+   "score": 52,
    "corroboration": 13,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -6753,7 +6889,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 18.29,
+   "score_raw": 18.22,
    "score": 18,
    "corroboration": 1,
    "also_in": [],
@@ -6961,7 +7097,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 19.36,
+   "score_raw": 19.29,
    "score": 25,
    "corroboration": 2,
    "also_in": [
@@ -7029,7 +7165,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 14.92,
+   "score_raw": 14.87,
    "score": 15,
    "corroboration": 1,
    "also_in": [],
@@ -7093,7 +7229,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 22.73,
+   "score_raw": 22.64,
    "score": 23,
    "corroboration": 1,
    "also_in": [],
@@ -7409,7 +7545,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 14.84,
+   "score_raw": 14.78,
    "score": 15,
    "corroboration": 1,
    "also_in": [],
@@ -7440,7 +7576,7 @@
     "counter-drone",
     "drone detection"
    ],
-   "score_raw": 21.42,
+   "score_raw": 21.34,
    "score": 27,
    "corroboration": 2,
    "also_in": [
@@ -7472,7 +7608,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 15.71,
+   "score_raw": 15.65,
    "score": 16,
    "corroboration": 1,
    "also_in": [],
@@ -7564,7 +7700,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 14.8,
+   "score_raw": 14.74,
    "score": 15,
    "corroboration": 1,
    "also_in": [],
@@ -7723,7 +7859,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 15.66,
+   "score_raw": 15.6,
    "score": 16,
    "corroboration": 3,
    "also_in": [
@@ -7880,7 +8016,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 14.66,
+   "score_raw": 14.61,
    "score": 15,
    "corroboration": 1,
    "also_in": [],
@@ -8110,7 +8246,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 24.74,
+   "score_raw": 24.65,
    "score": 25,
    "corroboration": 4,
    "also_in": [
@@ -8910,7 +9046,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 25.19,
+   "score_raw": 24.65,
    "score": 25,
    "corroboration": 2,
    "also_in": [
@@ -9014,7 +9150,7 @@
     "counter-drone",
     "drone defense"
    ],
-   "score_raw": 29.88,
+   "score_raw": 29.77,
    "score": 30,
    "corroboration": 3,
    "also_in": [
@@ -9756,7 +9892,7 @@
     "counter-uas",
     "drone defense"
    ],
-   "score_raw": 29.94,
+   "score_raw": 29.83,
    "score": 30,
    "corroboration": 2,
    "also_in": [
@@ -11580,8 +11716,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 17.51,
-   "score": 18,
+   "score_raw": 17.46,
+   "score": 17,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-20T20:11:18.794549+00:00",
@@ -11875,8 +12011,8 @@
     "counter-drone",
     "drone defence"
    ],
-   "score_raw": 30.58,
-   "score": 31,
+   "score_raw": 30.49,
+   "score": 30,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-13T00:15:52.508065+00:00",
@@ -12363,8 +12499,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 22.92,
-   "score": 41,
+   "score_raw": 22.82,
+   "score": 35,
    "corroboration": 10,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -12465,7 +12601,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 13.57,
+   "score_raw": 13.52,
    "score": 14,
    "corroboration": 1,
    "also_in": [],
@@ -12500,8 +12636,8 @@
     "abfangdrohne",
     "drohnenabwehr"
    ],
-   "score_raw": 22.56,
-   "score": 23,
+   "score_raw": 22.49,
+   "score": 22,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-18T11:20:02.291004+00:00",
@@ -12662,7 +12798,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 32.26,
+   "score_raw": 32.17,
    "score": 32,
    "corroboration": 1,
    "also_in": [],
@@ -12972,7 +13108,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 22.66,
+   "score_raw": 22.59,
    "score": 23,
    "corroboration": 1,
    "also_in": [],
@@ -13479,7 +13615,7 @@
     "counter-drone",
     "drone defense"
    ],
-   "score_raw": 37.12,
+   "score_raw": 37.01,
    "score": 43,
    "corroboration": 4,
    "also_in": [
@@ -13604,7 +13740,7 @@
     "counter-drone",
     "drone defense"
    ],
-   "score_raw": 18.13,
+   "score_raw": 18.08,
    "score": 18,
    "corroboration": 1,
    "also_in": [],
@@ -13736,7 +13872,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 13.21,
+   "score_raw": 13.17,
    "score": 13,
    "corroboration": 1,
    "also_in": [],
@@ -13796,7 +13932,7 @@
    "core_terms": [
     "counter-uas"
    ],
-   "score_raw": 13.21,
+   "score_raw": 13.17,
    "score": 13,
    "corroboration": 1,
    "also_in": [],
@@ -13955,7 +14091,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 14.05,
+   "score_raw": 14.01,
    "score": 14,
    "corroboration": 2,
    "also_in": [
@@ -13987,7 +14123,7 @@
    "core_terms": [
     "counter-uas"
    ],
-   "score_raw": 13.21,
+   "score_raw": 13.17,
    "score": 13,
    "corroboration": 1,
    "also_in": [],
@@ -14837,7 +14973,7 @@
    "core_terms": [
     "counter drone"
    ],
-   "score_raw": 13.04,
+   "score_raw": 13.01,
    "score": 13,
    "corroboration": 2,
    "also_in": [
@@ -15251,7 +15387,7 @@
    "core_terms": [
     "counter-uas"
    ],
-   "score_raw": 13.1,
+   "score_raw": 13.06,
    "score": 13,
    "corroboration": 1,
    "also_in": [],
@@ -15319,7 +15455,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 17.01,
+   "score_raw": 16.97,
    "score": 23,
    "corroboration": 2,
    "also_in": [],
@@ -15972,7 +16108,7 @@
    "core_terms": [
     "c-uas"
    ],
-   "score_raw": 13.04,
+   "score_raw": 13.01,
    "score": 13,
    "corroboration": 1,
    "also_in": [],
@@ -16068,7 +16204,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 17.58,
+   "score_raw": 17.53,
    "score": 18,
    "corroboration": 1,
    "also_in": [],
@@ -16403,7 +16539,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 21.75,
+   "score_raw": 21.69,
    "score": 28,
    "corroboration": 3,
    "also_in": [
@@ -16441,7 +16577,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 29.91,
+   "score_raw": 29.83,
    "score": 42,
    "corroboration": 5,
    "also_in": [
@@ -16609,7 +16745,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 21.75,
+   "score_raw": 21.69,
    "score": 22,
    "corroboration": 4,
    "also_in": [
@@ -17226,7 +17362,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 13.66,
+   "score_raw": 13.63,
    "score": 14,
    "corroboration": 2,
    "also_in": [
@@ -17382,7 +17518,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 12.89,
+   "score_raw": 12.86,
    "score": 13,
    "corroboration": 1,
    "also_in": [],
@@ -17628,7 +17764,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 12.8,
+   "score_raw": 12.77,
    "score": 13,
    "corroboration": 1,
    "also_in": [],
@@ -18057,7 +18193,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 17.16,
+   "score_raw": 17.12,
    "score": 23,
    "corroboration": 2,
    "also_in": [
@@ -18123,7 +18259,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 15.75,
+   "score_raw": 15.71,
    "score": 16,
    "corroboration": 2,
    "also_in": [],
@@ -18153,7 +18289,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 12.47,
+   "score_raw": 12.45,
    "score": 12,
    "corroboration": 1,
    "also_in": [],
@@ -18309,7 +18445,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 12.47,
+   "score_raw": 12.45,
    "score": 12,
    "corroboration": 2,
    "also_in": [],
@@ -18341,7 +18477,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 23.59,
+   "score_raw": 23.54,
    "score": 24,
    "corroboration": 2,
    "also_in": [
@@ -18536,8 +18672,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 12.5,
-   "score": 13,
+   "score_raw": 12.47,
+   "score": 12,
    "corroboration": 3,
    "also_in": [],
    "first_seen": "2026-12-05T17:19:28.679913+00:00",
@@ -18785,8 +18921,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 22.21,
-   "score": 28,
+   "score_raw": 22.16,
+   "score": 34,
    "corroboration": 3,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -19147,7 +19283,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 25.84,
+   "score_raw": 25.79,
    "score": 26,
    "corroboration": 1,
    "also_in": [],
@@ -19690,7 +19826,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 12.47,
+   "score_raw": 12.45,
    "score": 12,
    "corroboration": 2,
    "also_in": [],
@@ -19818,7 +19954,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 12.35,
+   "score_raw": 12.33,
    "score": 12,
    "corroboration": 1,
    "also_in": [],
@@ -20762,7 +20898,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 12.35,
+   "score_raw": 12.33,
    "score": 12,
    "corroboration": 1,
    "also_in": [],
@@ -20966,7 +21102,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 13.08,
+   "score_raw": 13.05,
    "score": 19,
    "corroboration": 2,
    "also_in": [
@@ -21088,7 +21224,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 12.35,
+   "score_raw": 12.33,
    "score": 12,
    "corroboration": 2,
    "also_in": [],
@@ -21344,7 +21480,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 12.35,
+   "score_raw": 12.33,
    "score": 12,
    "corroboration": 1,
    "also_in": [],
@@ -21374,7 +21510,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 12.35,
+   "score_raw": 12.33,
    "score": 12,
    "corroboration": 1,
    "also_in": [],
@@ -21754,7 +21890,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 15.02,
+   "score_raw": 14.99,
    "score": 15,
    "corroboration": 1,
    "also_in": [],
@@ -21849,7 +21985,7 @@
     "counter-uas",
     "drone detection"
    ],
-   "score_raw": 17.67,
+   "score_raw": 17.63,
    "score": 18,
    "corroboration": 1,
    "also_in": [],
@@ -22860,7 +22996,7 @@
     "counter-drone",
     "drone defence"
    ],
-   "score_raw": 25.37,
+   "score_raw": 25.32,
    "score": 25,
    "corroboration": 3,
    "also_in": [
@@ -23127,7 +23263,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 15.02,
+   "score_raw": 14.99,
    "score": 15,
    "corroboration": 1,
    "also_in": [],
@@ -23631,7 +23767,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 12.13,
+   "score_raw": 12.1,
    "score": 12,
    "corroboration": 1,
    "also_in": [],
@@ -24109,7 +24245,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 12.13,
+   "score_raw": 12.1,
    "score": 12,
    "corroboration": 1,
    "also_in": [],
@@ -24173,8 +24309,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 19.52,
-   "score": 26,
+   "score_raw": 19.48,
+   "score": 25,
    "corroboration": 2,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -24406,7 +24542,7 @@
    "core_terms": [
     "c-uas"
    ],
-   "score_raw": 14.9,
+   "score_raw": 14.87,
    "score": 15,
    "corroboration": 1,
    "also_in": [],
@@ -24822,7 +24958,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 23.34,
+   "score_raw": 23.3,
    "score": 23,
    "corroboration": 1,
    "also_in": [],
@@ -24954,7 +25090,7 @@
    "core_terms": [
     "c-uas"
    ],
-   "score_raw": 12.12,
+   "score_raw": 12.1,
    "score": 12,
    "corroboration": 1,
    "also_in": [],
@@ -25980,7 +26116,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 28.25,
+   "score_raw": 28.2,
    "score": 28,
    "corroboration": 3,
    "also_in": [
@@ -26696,7 +26832,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 28.25,
+   "score_raw": 28.2,
    "score": 28,
    "corroboration": 1,
    "also_in": [],
@@ -28023,7 +28159,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 19.22,
+   "score_raw": 19.19,
    "score": 19,
    "corroboration": 1,
    "also_in": [],
@@ -28775,7 +28911,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 11.66,
+   "score_raw": 11.65,
    "score": 12,
    "corroboration": 1,
    "also_in": [],
@@ -29009,7 +29145,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 16.86,
+   "score_raw": 16.83,
    "score": 17,
    "corroboration": 2,
    "also_in": [],
@@ -31020,8 +31156,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 11.51,
-   "score": 12,
+   "score_raw": 11.5,
+   "score": 11,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-11-25T00:44:25.865906+00:00",
@@ -33075,7 +33211,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 18.31,
+   "score_raw": 18.29,
    "score": 18,
    "corroboration": 2,
    "also_in": [
@@ -33919,7 +34055,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 19.0,
+   "score_raw": 18.98,
    "score": 19,
    "corroboration": 1,
    "also_in": [],
@@ -34921,8 +35057,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 17.1,
-   "score": 17,
+   "score_raw": 15.4,
+   "score": 15,
    "corroboration": 2,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -35525,7 +35661,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 11.15,
+   "score_raw": 11.14,
    "score": 11,
    "corroboration": 2,
    "also_in": [],
@@ -36603,7 +36739,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 14.84,
+   "score_raw": 14.83,
    "score": 15,
    "corroboration": 2,
    "also_in": [
@@ -37192,7 +37328,7 @@
    "core_terms": [
     "counter-uas"
    ],
-   "score_raw": 14.37,
+   "score_raw": 14.35,
    "score": 14,
    "corroboration": 1,
    "also_in": [],
@@ -37432,7 +37568,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 18.66,
+   "score_raw": 18.64,
    "score": 25,
    "corroboration": 2,
    "also_in": [
@@ -38298,7 +38434,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 11.02,
+   "score_raw": 11.01,
    "score": 11,
    "corroboration": 1,
    "also_in": [],
@@ -39343,7 +39479,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 11.58,
+   "score_raw": 11.57,
    "score": 18,
    "corroboration": 2,
    "also_in": [
@@ -39669,7 +39805,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 10.9,
+   "score_raw": 10.89,
    "score": 11,
    "corroboration": 1,
    "also_in": [],
@@ -40253,7 +40389,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 10.9,
+   "score_raw": 10.89,
    "score": 11,
    "corroboration": 1,
    "also_in": [],
@@ -40387,7 +40523,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 18.39,
+   "score_raw": 18.38,
    "score": 18,
    "corroboration": 1,
    "also_in": [],
@@ -40486,7 +40622,7 @@
     "drohnenabwehr",
     "drohnenabwehrsystem"
    ],
-   "score_raw": 14.86,
+   "score_raw": 14.85,
    "score": 15,
    "corroboration": 1,
    "also_in": [],
@@ -41881,7 +42017,7 @@
    "core_terms": [
     "drohnenalarm"
    ],
-   "score_raw": 19.16,
+   "score_raw": 19.15,
    "score": 19,
    "corroboration": 1,
    "also_in": [],
@@ -42989,7 +43125,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 13.67,
+   "score_raw": 13.66,
    "score": 14,
    "corroboration": 1,
    "also_in": [],
@@ -45228,7 +45364,7 @@
    "core_terms": [
     "counter drone"
    ],
-   "score_raw": 18.23,
+   "score_raw": 18.22,
    "score": 18,
    "corroboration": 2,
    "also_in": [
@@ -45985,7 +46121,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 18.91,
+   "score_raw": 18.9,
    "score": 25,
    "corroboration": 2,
    "also_in": [],
@@ -46251,7 +46387,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 18.09,
+   "score_raw": 18.08,
    "score": 18,
    "corroboration": 2,
    "also_in": [
@@ -46431,7 +46567,7 @@
     "c-uas",
     "counter-drone"
    ],
-   "score_raw": 29.32,
+   "score_raw": 29.3,
    "score": 35,
    "corroboration": 5,
    "also_in": [
@@ -47116,7 +47252,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 10.7,
+   "score_raw": 10.69,
    "score": 11,
    "corroboration": 1,
    "also_in": [],
@@ -47463,7 +47599,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 25.13,
+   "score_raw": 25.12,
    "score": 31,
    "corroboration": 2,
    "also_in": [
@@ -47905,7 +48041,7 @@
    "core_terms": [
     "drohnenalarm"
    ],
-   "score_raw": 18.86,
+   "score_raw": 18.85,
    "score": 19,
    "corroboration": 1,
    "also_in": [],
@@ -48801,7 +48937,7 @@
    "core_terms": [
     "counter-uas"
    ],
-   "score_raw": 24.08,
+   "score_raw": 24.07,
    "score": 24,
    "corroboration": 1,
    "also_in": [],
@@ -49796,7 +49932,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 10.7,
+   "score_raw": 10.69,
    "score": 11,
    "corroboration": 1,
    "also_in": [],
@@ -49830,7 +49966,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 13.84,
+   "score_raw": 13.83,
    "score": 14,
    "corroboration": 1,
    "also_in": [],
@@ -53758,7 +53894,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 13.72,
+   "score_raw": 13.71,
    "score": 14,
    "corroboration": 2,
    "also_in": [],
@@ -56830,8 +56966,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 25.23,
-   "score": 31,
+   "score_raw": 25.11,
+   "score": 37,
    "corroboration": 4,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -60759,7 +60895,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 11.08,
+   "score_raw": 11.07,
    "score": 11,
    "corroboration": 2,
    "also_in": [
@@ -78183,7 +78319,7 @@
    "core_terms": [
     "drohnendetektion"
    ],
-   "score_raw": 18.27,
+   "score_raw": 18.26,
    "score": 18,
    "corroboration": 1,
    "also_in": [],
@@ -78303,7 +78439,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 10.39,
+   "score_raw": 10.36,
    "score": 10,
    "corroboration": 1,
    "also_in": [],
@@ -80975,7 +81111,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 16.65,
+   "score_raw": 16.64,
    "score": 17,
    "corroboration": 2,
    "also_in": [
@@ -92847,8 +92983,8 @@
    "core_terms": [
     "drohnenalarm"
    ],
-   "score_raw": 18.21,
-   "score": 18,
+   "score_raw": 18.2,
+   "score": 24,
    "corroboration": 2,
    "also_in": [],
    "first_seen": "2026-09-22T09:58:25.518850+00:00",
@@ -98903,8 +99039,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 19.51,
-   "score": 20,
+   "score_raw": 19.48,
+   "score": 19,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-09-13T13:20:35.596395+00:00",
@@ -102905,7 +103041,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 20.36,
+   "score_raw": 20.35,
    "score": 20,
    "corroboration": 2,
    "also_in": [
@@ -109753,7 +109889,7 @@
     "drohnenabwehr"
    ],
    "score_raw": 14.16,
-   "score": 20,
+   "score": 14,
    "corroboration": 5,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -110512,44 +110648,9 @@
     "konfidenz": "regelbasiert"
    },
    "region": "EMEA"
-  },
-  {
-   "id": "1c729b3bdc043aaf",
-   "title": "Marine Corps stands up group to train all its Marines on drone and counter-drone systems",
-   "summary": "Marine Corps stands up group to train all its Marines on drone and counter-drone systems Sandboxx",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjZ1UnY1dHpCc21HdkEwdnlHRm1WUU5JYkpEcWxROGZJYW5RTFJtLW5mdjZCV3NiVmV1bTBCTnhLcWo4R2JhbkZUdWFMVUdHY1Q1bnRNeERUS0ZhcFVVejFjZ0RrMkZQZC04TDdYVGpfcWQ5cTR1TDBWUGVHQWV0cV9tb1RaRFc4b0NrOXkwbEpxWWFRRXRuQTY2WDNFaGNmTXZQX1lqS2tCbS1HMTB0bnYxQTctRjFnRVE?oc=5",
-   "source": "Google News EN – Counter-UAS",
-   "source_weight": 0.85,
-   "published": "2026-08-29T18:46:58+00:00",
-   "category": "Sonstiges",
-   "categories": [],
-   "vendors": [],
-   "business_tags": [],
-   "signals": [],
-   "core_terms": [
-    "counter-drone"
-   ],
-   "score_raw": 16.0,
-   "score": 16,
-   "corroboration": 1,
-   "also_in": [],
-   "first_seen": "2026-09-04T12:48:30.529839+00:00",
-   "ai_review": null,
-   "verdict": {
-    "kern": "Sonstiges – kein erkennbarer Bezug zu unseren Schutzobjekten.",
-    "bedeutung": "Kein Handlungsbedarf erkennbar.",
-    "einstufung": "beobachten",
-    "konfidenz": "regelbasiert"
-   },
-   "region": "World"
   }
  ],
  "runs": [
-  {
-   "at": "2026-09-20T18:51:49.739380+00:00",
-   "found": 284,
-   "new": 13
-  },
   {
    "at": "2026-09-21T10:43:40.067603+00:00",
    "found": 283,
@@ -111544,9 +111645,14 @@
    "at": "2026-12-27T15:25:52.226577+00:00",
    "found": 220,
    "new": 8
+  },
+  {
+   "at": "2026-12-27T20:44:33.048168+00:00",
+   "found": 225,
+   "new": 4
   }
  ],
- "generated": "2026-12-27T15:25:52.226577+00:00",
+ "generated": "2026-12-27T20:44:33.048168+00:00",
  "problems": [
   [
    "Army Recognition",
