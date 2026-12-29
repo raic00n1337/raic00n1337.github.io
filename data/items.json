@@ -1,6 +1,72 @@
 {
  "items": [
   {
+   "id": "039cbd014a3d008e",
+   "title": "Ukraine Seeks Drone Defenses for Its Growing Fleet of Ground Robots",
+   "summary": "Ukraine is developing active protection systems for its ground robots as the platforms take on more missions and face growing threats from Russian drones. The post Ukraine Seeks Drone Defenses for Its Growing Fleet of Ground Robots appeared first on The Defense Post .",
+   "link": "https://thedefensepost.com/2026/12/29/ukraine-ground-robot-drone-defenses/",
+   "source": "The Defense Post",
+   "source_weight": 1.0,
+   "published": "2026-12-29T12:29:29+00:00",
+   "category": "Sonstiges",
+   "region": "EMEA",
+   "categories": [],
+   "vendors": [],
+   "business_tags": [],
+   "signals": [],
+   "core_terms": [
+    "drone defense"
+   ],
+   "score_raw": 21.98,
+   "score": 22,
+   "corroboration": 1,
+   "also_in": [],
+   "first_seen": "2026-12-29T13:33:22.686713+00:00",
+   "ai_review": null,
+   "verdict": {
+    "kern": "Sonstiges – kein erkennbarer Bezug zu unseren Schutzobjekten.",
+    "bedeutung": "Kein Handlungsbedarf erkennbar.",
+    "einstufung": "beobachten",
+    "konfidenz": "regelbasiert"
+   }
+  },
+  {
+   "id": "4cee951cc47f64ee",
+   "title": "Bundeswehr will verstärkt von ukrainischer Kriegserfahrung profitieren",
+   "summary": "Deutschland und die Ukraine bauen ihre militärische Zusammenarbeit weiter aus. Künftig sollen deutsche und ukrainische Heeresverbände direkte Partnerschaften eingehen, Ausbilder ausgetauscht und militärische Einsatzverfahren gemeinsam weiterentwickelt werden. Insbesondere beim Einsatz unbemannter Systeme, in der Drohnenabwehr und bei der datenbasierten Gefechtsführung will die Bundeswehr von den E",
+   "link": "https://militaeraktuell.at/bundeswehr-ukraine-kriegserfahrung-profitieren/",
+   "source": "Militär Aktuell",
+   "source_weight": 1.0,
+   "published": "2026-12-29T08:07:41+00:00",
+   "category": "Programme & Verbände",
+   "region": "DACH",
+   "categories": [
+    "Programme & Verbände",
+    "Markt & Unternehmen"
+   ],
+   "vendors": [],
+   "business_tags": [],
+   "signals": [
+    "bundeswehr",
+    "partnerschaft"
+   ],
+   "core_terms": [
+    "drohnenabwehr"
+   ],
+   "score_raw": 30.67,
+   "score": 31,
+   "corroboration": 1,
+   "also_in": [],
+   "first_seen": "2026-12-29T13:33:22.710641+00:00",
+   "ai_review": null,
+   "verdict": {
+    "kern": "Programme & Verbände – kein erkennbarer Bezug zu unseren Schutzobjekten.",
+    "bedeutung": "Kein Handlungsbedarf erkennbar.",
+    "einstufung": "beobachten",
+    "konfidenz": "regelbasiert"
+   }
+  },
+  {
    "id": "3ec81d8c4079b0fd",
    "title": "Ondas Is Up 18% in a Week but Still Down 49% This Year After Winning a Counter-Drone Contract. Can ONDS Hit $6 by 2027?",
    "summary": "Ondas Is Up 18% in a Week but Still Down 49% This Year After Winning a Counter-Drone Contract. Can ONDS Hit $6 by 2027? 24/7 Wall St.",
@@ -21,8 +87,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 31.42,
-   "score": 37,
+   "score_raw": 30.96,
+   "score": 31,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -94,8 +160,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 48.65,
-   "score": 55,
+   "score_raw": 47.95,
+   "score": 48,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -104,8 +170,8 @@
    "ai_review": null,
    "verdict": {
     "kern": "Beschaffung & Aufträge – kein erkennbarer Bezug zu unseren Schutzobjekten; von 2 Quellen gemeldet.",
-    "bedeutung": "Vergabeunterlagen und Losschnitt ansehen, falls das Segment zu uns passt.",
-    "einstufung": "prüfen",
+    "bedeutung": "Kein Handlungsbedarf erkennbar.",
+    "einstufung": "beobachten",
     "konfidenz": "regelbasiert"
    }
   },
@@ -130,7 +196,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 31.25,
+   "score_raw": 30.8,
    "score": 49,
    "corroboration": 8,
    "also_in": [
@@ -140,6 +206,36 @@
    "ai_review": null,
    "verdict": {
     "kern": "Beschaffung & Aufträge – kein erkennbarer Bezug zu unseren Schutzobjekten; von 8 Quellen gemeldet.",
+    "bedeutung": "Kein Handlungsbedarf erkennbar.",
+    "einstufung": "beobachten",
+    "konfidenz": "regelbasiert"
+   }
+  },
+  {
+   "id": "651bec92abd35c70",
+   "title": "Ondas Wins $500M U.S. Army Deal to Expand Counter-Drone Business",
+   "summary": "Ondas Wins $500M U.S. Army Deal to Expand Counter-Drone Business Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkl6WUlMTXd2bWlUaDJEUEdXZllDNjdNVWU0MmZ4cDU1enlxM2cxUm4yYlZodFptcEViaG1tcVBiOTltcS0wTDVTNVpZNnBIaU5sZGNsRnRYbFhLaHpzbmItaUFzMlZzOWI5Yk1VNHlXdHVZX3lwWXZpajhxTHkwR2RibngtbU9qYk53dm8yaVJTVTF3?oc=5",
+   "source": "Google News EN – C-UAS contracts",
+   "source_weight": 0.9,
+   "published": "2026-12-28T13:09:00+00:00",
+   "category": "Sonstiges",
+   "region": "World",
+   "categories": [],
+   "vendors": [],
+   "business_tags": [],
+   "signals": [],
+   "core_terms": [
+    "counter-drone"
+   ],
+   "score_raw": 19.29,
+   "score": 25,
+   "corroboration": 2,
+   "also_in": [],
+   "first_seen": "2026-12-29T13:33:22.485496+00:00",
+   "ai_review": null,
+   "verdict": {
+    "kern": "Sonstiges – kein erkennbarer Bezug zu unseren Schutzobjekten; von 2 Quellen gemeldet.",
     "bedeutung": "Kein Handlungsbedarf erkennbar.",
     "einstufung": "beobachten",
     "konfidenz": "regelbasiert"
@@ -265,8 +361,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 31.08,
-   "score": 37,
+   "score_raw": 30.64,
+   "score": 31,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -333,8 +429,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 35.33,
-   "score": 41,
+   "score_raw": 34.83,
+   "score": 35,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -395,8 +491,8 @@
    "core_terms": [
     "drone detection"
    ],
-   "score_raw": 19.07,
-   "score": 25,
+   "score_raw": 18.8,
+   "score": 19,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -493,8 +589,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 25.94,
-   "score": 38,
+   "score_raw": 25.58,
+   "score": 26,
    "corroboration": 3,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -590,8 +686,8 @@
     "c-uas",
     "counter-drone"
    ],
-   "score_raw": 51.85,
-   "score": 64,
+   "score_raw": 51.15,
+   "score": 63,
    "corroboration": 9,
    "also_in": [
     "Google News EN – C-UAS contracts",
@@ -979,8 +1075,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 31.33,
-   "score": 37,
+   "score_raw": 30.93,
+   "score": 31,
    "corroboration": 2,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -1347,8 +1443,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 28.44,
-   "score": 34,
+   "score_raw": 28.08,
+   "score": 28,
    "corroboration": 3,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -1419,8 +1515,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 28.41,
-   "score": 34,
+   "score_raw": 28.05,
+   "score": 28,
    "corroboration": 4,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -1652,8 +1748,8 @@
    "core_terms": [
     "counter-uas"
    ],
-   "score_raw": 32.34,
-   "score": 50,
+   "score_raw": 31.94,
+   "score": 44,
    "corroboration": 11,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -2290,8 +2386,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 27.8,
-   "score": 34,
+   "score_raw": 27.46,
+   "score": 27,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -2322,7 +2418,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 17.42,
+   "score_raw": 17.21,
    "score": 17,
    "corroboration": 2,
    "also_in": [
@@ -2563,8 +2659,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 53.23,
-   "score": 65,
+   "score_raw": 52.59,
+   "score": 59,
    "corroboration": 3,
    "also_in": [
     "Google News EN – C-UAS contracts",
@@ -2600,8 +2696,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 39.92,
-   "score": 46,
+   "score_raw": 39.44,
+   "score": 45,
    "corroboration": 3,
    "also_in": [
     "Google News EN – C-UAS contracts",
@@ -2894,7 +2990,7 @@
    "core_terms": [
     "anti-drone"
    ],
-   "score_raw": 27.05,
+   "score_raw": 26.73,
    "score": 27,
    "corroboration": 2,
    "also_in": [
@@ -2930,7 +3026,7 @@
    "core_terms": [
     "counter drone"
    ],
-   "score_raw": 27.25,
+   "score_raw": 26.93,
    "score": 27,
    "corroboration": 2,
    "also_in": [
@@ -3233,8 +3329,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 27.16,
-   "score": 39,
+   "score_raw": 26.85,
+   "score": 33,
    "corroboration": 4,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -3369,8 +3465,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 32.05,
-   "score": 38,
+   "score_raw": 31.68,
+   "score": 32,
    "corroboration": 2,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -3508,7 +3604,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 16.99,
+   "score_raw": 16.79,
    "score": 17,
    "corroboration": 2,
    "also_in": [
@@ -3682,7 +3778,7 @@
     "drohnenabwehr",
     "drohnenabwehrsystem"
    ],
-   "score_raw": 42.28,
+   "score_raw": 41.79,
    "score": 42,
    "corroboration": 3,
    "also_in": [
@@ -4005,8 +4101,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 16.88,
-   "score": 35,
+   "score_raw": 16.69,
+   "score": 29,
    "corroboration": 5,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -4297,8 +4393,8 @@
    "core_terms": [
     "counter drone"
    ],
-   "score_raw": 26.92,
-   "score": 33,
+   "score_raw": 26.18,
+   "score": 26,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -4307,6 +4403,40 @@
    "ai_review": null,
    "verdict": {
     "kern": "Beschaffung & Aufträge – kein erkennbarer Bezug zu unseren Schutzobjekten; von 2 Quellen gemeldet.",
+    "bedeutung": "Kein Handlungsbedarf erkennbar.",
+    "einstufung": "beobachten",
+    "konfidenz": "regelbasiert"
+   }
+  },
+  {
+   "id": "889b856490a8e1b8",
+   "title": "Ondas Jumps 10%, Extending Its Rally After Its DZYNE Unit Won an Army Counter-Drone Contract Worth Up to $500 Million. The Stock Is Still Down 47% This Year",
+   "summary": "Ondas Jumps 10%, Extending Its Rally After Its DZYNE Unit Won an Army Counter-Drone Contract Worth Up to $500 Million. The Stock Is Still Down 47% This Year The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPdkRlNlFuYTk1QXhIVE02aWxZOTgzWHFSeHFmSl9rejVNSmp3RHEyRGhfZ1dPZ2V5MFV0dTg4RDczQmgwaTdVS0RLbFlPUzhJbHZYbmV1THdtdWRDZzNBSEFsWlBPTEdmSHlTYzdPcVhZT2I2Z1Z3bG1KRXNvV3Ftal9sZjlxd0hHS0lnYzFyNFhFY1RJZVd2WlhmZ2locUgxY2xqMmRnNkN6VDRHblFkTDJJT0VzTW5BeU1QZVhkUDlMZE1jbHZjaldqaFA2QWxhYWZCYzgtWDVkUVZhd3NIN3FiTVZfRTVqQVNVQXl6XzBfaU9WLVBoQzBFdV9NWDFwdWhNSDFiallaaTA1ZlpvYWd4VExLTWdzR1BLcEdaMjJLc0pYbDhzUGZKdzZGNlVKbTk2djVKOXNKS0hiZEhYbUxJaEtpR1lmcUptSWM4RHk2Q2ZPMzBn?oc=5",
+   "source": "Google News EN – C-UAS contracts",
+   "source_weight": 0.9,
+   "published": "2026-12-21T18:01:54+00:00",
+   "category": "Beschaffung & Aufträge",
+   "region": "World",
+   "categories": [
+    "Beschaffung & Aufträge"
+   ],
+   "vendors": [],
+   "business_tags": [],
+   "signals": [
+    "contract"
+   ],
+   "core_terms": [
+    "counter-drone"
+   ],
+   "score_raw": 26.4,
+   "score": 44,
+   "corroboration": 6,
+   "also_in": [],
+   "first_seen": "2026-12-29T13:33:22.553191+00:00",
+   "ai_review": null,
+   "verdict": {
+    "kern": "Beschaffung & Aufträge – kein erkennbarer Bezug zu unseren Schutzobjekten; von 6 Quellen gemeldet.",
     "bedeutung": "Kein Handlungsbedarf erkennbar.",
     "einstufung": "beobachten",
     "konfidenz": "regelbasiert"
@@ -4542,8 +4672,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 37.71,
-   "score": 38,
+   "score_raw": 37.29,
+   "score": 37,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -4578,8 +4708,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 26.63,
-   "score": 27,
+   "score_raw": 26.33,
+   "score": 26,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -5953,7 +6083,7 @@
    "core_terms": [
     "drone defense"
    ],
-   "score_raw": 16.04,
+   "score_raw": 15.87,
    "score": 16,
    "corroboration": 2,
    "also_in": [
@@ -6221,8 +6351,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 25.18,
-   "score": 31,
+   "score_raw": 24.92,
+   "score": 25,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -7137,7 +7267,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 39.47,
+   "score_raw": 39.09,
    "score": 51,
    "corroboration": 13,
    "also_in": [
@@ -7542,8 +7672,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 18.91,
-   "score": 25,
+   "score_raw": 18.73,
+   "score": 19,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -8021,8 +8151,8 @@
     "counter-drone",
     "drone detection"
    ],
-   "score_raw": 20.93,
-   "score": 27,
+   "score_raw": 20.73,
+   "score": 21,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -8053,7 +8183,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 15.35,
+   "score_raw": 15.2,
    "score": 15,
    "corroboration": 1,
    "also_in": [],
@@ -8304,7 +8434,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 15.3,
+   "score_raw": 15.16,
    "score": 15,
    "corroboration": 3,
    "also_in": [
@@ -8691,7 +8821,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 24.19,
+   "score_raw": 23.97,
    "score": 24,
    "corroboration": 4,
    "also_in": [
@@ -9144,7 +9274,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 20.7,
+   "score_raw": 20.51,
    "score": 21,
    "corroboration": 3,
    "also_in": [
@@ -9491,8 +9621,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 24.65,
-   "score": 25,
+   "score_raw": 23.97,
+   "score": 24,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -9558,7 +9688,7 @@
     "counter-drone",
     "drone defense"
    ],
-   "score_raw": 29.24,
+   "score_raw": 28.98,
    "score": 35,
    "corroboration": 4,
    "also_in": [
@@ -10337,7 +10467,7 @@
     "counter-uas",
     "drone defense"
    ],
-   "score_raw": 29.29,
+   "score_raw": 29.03,
    "score": 29,
    "corroboration": 2,
    "also_in": [
@@ -12944,8 +13074,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 22.47,
-   "score": 40,
+   "score_raw": 22.31,
+   "score": 22,
    "corroboration": 10,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -13553,7 +13683,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 22.26,
+   "score_raw": 22.1,
    "score": 22,
    "corroboration": 1,
    "also_in": [],
@@ -14060,7 +14190,7 @@
     "counter-drone",
     "drone defense"
    ],
-   "score_raw": 36.48,
+   "score_raw": 36.22,
    "score": 42,
    "corroboration": 4,
    "also_in": [
@@ -14536,7 +14666,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 13.81,
+   "score_raw": 13.72,
    "score": 14,
    "corroboration": 2,
    "also_in": [
@@ -16718,7 +16848,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 16.66,
+   "score_raw": 16.55,
    "score": 17,
    "corroboration": 2,
    "also_in": [],
@@ -16984,8 +17114,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 21.42,
-   "score": 27,
+   "score_raw": 21.29,
+   "score": 21,
    "corroboration": 3,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -17022,7 +17152,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 29.45,
+   "score_raw": 29.27,
    "score": 41,
    "corroboration": 5,
    "also_in": [
@@ -17190,7 +17320,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 21.42,
+   "score_raw": 21.29,
    "score": 21,
    "corroboration": 4,
    "also_in": [
@@ -17807,7 +17937,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 13.45,
+   "score_raw": 13.36,
    "score": 13,
    "corroboration": 2,
    "also_in": [
@@ -18638,8 +18768,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 16.93,
-   "score": 23,
+   "score_raw": 16.84,
+   "score": 17,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -19366,8 +19496,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 21.92,
-   "score": 28,
+   "score_raw": 21.8,
+   "score": 22,
    "corroboration": 3,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -20433,8 +20563,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 21.86,
-   "score": 22,
+   "score_raw": 16.69,
+   "score": 17,
    "corroboration": 1,
    "also_in": [],
    "first_seen": "2026-12-04T06:52:16.928883+00:00",
@@ -21547,8 +21677,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 12.91,
-   "score": 19,
+   "score_raw": 12.85,
+   "score": 13,
    "corroboration": 2,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -22125,6 +22255,40 @@
    "ai_review": null,
    "verdict": {
     "kern": "Beschaffung & Aufträge – kein erkennbarer Bezug zu unseren Schutzobjekten; Akteur genannt: DroneShield.",
+    "bedeutung": "Kein Handlungsbedarf erkennbar.",
+    "einstufung": "beobachten",
+    "konfidenz": "regelbasiert"
+   }
+  },
+  {
+   "id": "543aeb77c621f9e8",
+   "title": "2026 deutlich mehr Sichtungen: 48-Mal Drohnenalarm in Leipzig/Halle - LVZ",
+   "summary": "2026 deutlich mehr Sichtungen: 48-Mal Drohnenalarm in Leipzig/Halle LVZ - Leipziger Volkszeitung",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbndtb092STRfdWpvNmJKakNhazdsOGNLLW1KM1VaWlpEZ0lEdzh2cmNCcmk3WFJ5OFp2Qmt6MTBCTUFKT2xlNUExcWZPc3pkWUdHSmVrUDNiYW5FUktULVdSUkNNMmNGN0dvdjJaY2ZUR1VoWkw4UElrQlNwekJSZVFYOHVKenZCbHZBOE9NN1FDTnM1RVZlY25JcnBjbldEazlwdENzMWVOSzRkejlvcC1SQ2t1TjVqTlk5YmZtVjJsSGpjSjV0TlF3LVFqMEFvaFVZ0gHvAUFVX3lxTE1RcHRIb1hqOFVOVHVYZ2J3U1lnT25jbUJGYVhEbGN4RTVodGtTUG0tbEQzZTlHT214RG1HVm04WG1oUU8xczlEM1hiVnRYYU1yYnZ1V0ZISktiY0I0Rzc0R2swQi1meFYzdWZTNTNTbGw1b3Fnd0dIZ1NyUXJHTTk4LVlBWUNqVEFLNWVOaG9vRmNvaURYN1VBaDlJclNFQkxWckNIUGhHMFFtdEVxZzBoUUotRU9PdG5sOXlqbDAzaXJ2cVk2djBTeU5GaUg2TGtyVmQxcm9qa0N2UlZ5eEhMS3c5VkZFOTVuWGo5RFBn?oc=5",
+   "source": "Google News DE – Drohnensichtung KRITIS",
+   "source_weight": 0.85,
+   "published": "2026-12-03T06:07:02+00:00",
+   "category": "Vorfälle & Lagebild",
+   "region": "DACH",
+   "categories": [
+    "Vorfälle & Lagebild"
+   ],
+   "vendors": [],
+   "business_tags": [],
+   "signals": [
+    "sichtung"
+   ],
+   "core_terms": [
+    "drohnenalarm"
+   ],
+   "score_raw": 16.65,
+   "score": 17,
+   "corroboration": 1,
+   "also_in": [],
+   "first_seen": "2026-12-29T13:33:22.401381+00:00",
+   "ai_review": null,
+   "verdict": {
+    "kern": "Vorfälle & Lagebild – kein erkennbarer Bezug zu unseren Schutzobjekten.",
     "bedeutung": "Kein Handlungsbedarf erkennbar.",
     "einstufung": "beobachten",
     "konfidenz": "regelbasiert"
@@ -23441,7 +23605,7 @@
     "counter-drone",
     "drone defence"
    ],
-   "score_raw": 25.07,
+   "score_raw": 24.94,
    "score": 25,
    "corroboration": 3,
    "also_in": [
@@ -24754,8 +24918,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 19.29,
-   "score": 25,
+   "score_raw": 19.2,
+   "score": 19,
    "corroboration": 2,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -25403,7 +25567,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 23.08,
+   "score_raw": 22.97,
    "score": 23,
    "corroboration": 1,
    "also_in": [],
@@ -26561,7 +26725,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 27.95,
+   "score_raw": 27.83,
    "score": 28,
    "corroboration": 3,
    "also_in": [
@@ -27277,7 +27441,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 27.95,
+   "score_raw": 27.83,
    "score": 28,
    "corroboration": 1,
    "also_in": [],
@@ -33656,7 +33820,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 18.18,
+   "score_raw": 18.13,
    "score": 18,
    "corroboration": 2,
    "also_in": [
@@ -34500,7 +34664,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 18.88,
+   "score_raw": 18.83,
    "score": 19,
    "corroboration": 1,
    "also_in": [],
@@ -37184,7 +37348,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 14.76,
+   "score_raw": 14.73,
    "score": 15,
    "corroboration": 2,
    "also_in": [
@@ -38013,8 +38177,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 18.56,
-   "score": 25,
+   "score_raw": 18.52,
+   "score": 19,
    "corroboration": 2,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -39924,8 +40088,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 11.53,
-   "score": 18,
+   "score_raw": 11.51,
+   "score": 12,
    "corroboration": 2,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -40968,7 +41132,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 18.31,
+   "score_raw": 18.28,
    "score": 18,
    "corroboration": 1,
    "also_in": [],
@@ -42462,7 +42626,7 @@
    "core_terms": [
     "drohnenalarm"
    ],
-   "score_raw": 19.08,
+   "score_raw": 19.05,
    "score": 19,
    "corroboration": 1,
    "also_in": [],
@@ -45809,7 +45973,7 @@
    "core_terms": [
     "counter drone"
    ],
-   "score_raw": 18.16,
+   "score_raw": 18.13,
    "score": 18,
    "corroboration": 2,
    "also_in": [
@@ -46003,8 +46167,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 25.54,
-   "score": 26,
+   "score_raw": 25.2,
+   "score": 25,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -46832,7 +46996,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 18.03,
+   "score_raw": 18.01,
    "score": 18,
    "corroboration": 2,
    "also_in": [
@@ -47012,7 +47176,7 @@
     "c-uas",
     "counter-drone"
    ],
-   "score_raw": 29.23,
+   "score_raw": 29.19,
    "score": 35,
    "corroboration": 5,
    "also_in": [
@@ -48044,8 +48208,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 25.06,
-   "score": 31,
+   "score_raw": 25.03,
+   "score": 25,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -48486,7 +48650,7 @@
    "core_terms": [
     "drohnenalarm"
    ],
-   "score_raw": 18.81,
+   "score_raw": 18.79,
    "score": 19,
    "corroboration": 1,
    "also_in": [],
@@ -50315,7 +50479,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 14.2,
+   "score_raw": 14.18,
    "score": 14,
    "corroboration": 2,
    "also_in": [
@@ -57411,8 +57575,8 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 25.11,
-   "score": 37,
+   "score_raw": 25.06,
+   "score": 31,
    "corroboration": 4,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -58090,8 +58254,8 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 14.44,
-   "score": 20,
+   "score_raw": 14.43,
+   "score": 14,
    "corroboration": 2,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -58572,7 +58736,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 14.0,
+   "score_raw": 13.99,
    "score": 14,
    "corroboration": 1,
    "also_in": [],
@@ -59375,7 +59539,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 17.51,
+   "score_raw": 17.5,
    "score": 18,
    "corroboration": 2,
    "also_in": [
@@ -61340,7 +61504,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 11.06,
+   "score_raw": 11.05,
    "score": 11,
    "corroboration": 2,
    "also_in": [
@@ -64634,7 +64798,7 @@
    "core_terms": [
     "drohnenabwehr"
    ],
-   "score_raw": 13.91,
+   "score_raw": 13.9,
    "score": 14,
    "corroboration": 2,
    "also_in": [
@@ -75110,7 +75274,7 @@
     "counter-drone",
     "drone defence"
    ],
-   "score_raw": 21.48,
+   "score_raw": 21.47,
    "score": 21,
    "corroboration": 3,
    "also_in": [
@@ -81557,7 +81721,7 @@
     "counter-drone"
    ],
    "score_raw": 16.64,
-   "score": 23,
+   "score": 17,
    "corroboration": 2,
    "also_in": [
     "Google News EN – Counter-UAS"
@@ -86304,7 +86468,7 @@
    "core_terms": [
     "counter-drone"
    ],
-   "score_raw": 13.81,
+   "score_raw": 13.8,
    "score": 14,
    "corroboration": 3,
    "also_in": [
@@ -106070,7 +106234,7 @@
     "drohnenabwehr"
    ],
    "score_raw": 16.57,
-   "score": 23,
+   "score": 17,
    "corroboration": 2,
    "also_in": [
     "Google News DE – Drohnenabwehr"
@@ -110767,278 +110931,9 @@
     "konfidenz": "regelbasiert"
    },
    "region": "DACH"
-  },
-  {
-   "id": "240c781505303cba",
-   "title": "Electro Optic Systems (ASX: EOS): Counter-Drone Demand Drives 284% Revenue Surge and A$846 Million Order Book",
-   "summary": "Electro Optic Systems (ASX: EOS): Counter-Drone Demand Drives 284% Revenue Surge and A$846 Million Order Book Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaFR4b0hJNS1Fb0F4OE05bjBKaVZVX2lLUFpZZDZzV3VWZnNxemk0SG1aUGF1ZmJUaFFYV040VE5WUThTMEFIdV9OSk93ejd3VUF4ckxhSV9mNjFIN1dBVFEwODhSa20tLW9nYmxnSmJEX3pHV1otTU14VHB5bnExSS1SYjU1V0RobGRKWnVZMndUNFhRWGpycjFzTnNZMWxiSk9vR3gtTU1vOFJ0a3c2XzFxWkVkTm96dTFmeXF4eEJaaGxlZkxNd0RTOE9CN3hMOTA3MFJ2TEh6bmc?oc=5",
-   "source": "Google News EN – C-UAS contracts",
-   "source_weight": 0.9,
-   "published": "2026-08-31T12:59:00+00:00",
-   "category": "Beschaffung & Aufträge",
-   "categories": [
-    "Beschaffung & Aufträge",
-    "Markt & Unternehmen"
-   ],
-   "vendors": [],
-   "business_tags": [],
-   "signals": [
-    "order",
-    "revenue"
-   ],
-   "core_terms": [
-    "counter-drone"
-   ],
-   "score_raw": 35.02,
-   "score": 35,
-   "corroboration": 1,
-   "also_in": [],
-   "first_seen": "2026-09-04T12:48:30.606195+00:00",
-   "ai_review": null,
-   "verdict": {
-    "kern": "Beschaffung & Aufträge – kein erkennbarer Bezug zu unseren Schutzobjekten.",
-    "bedeutung": "Kein Handlungsbedarf erkennbar.",
-    "einstufung": "beobachten",
-    "konfidenz": "regelbasiert"
-   },
-   "region": "World"
-  },
-  {
-   "id": "c483c9ace01807f4",
-   "title": "Drohnenabwehr: Innenminister erwägen Treffen nach Leipzig-Vorfall",
-   "summary": "Drohnenabwehr: Innenminister erwägen Treffen nach Leipzig-Vorfall BILD",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVE94RDR6Vld4N21xVVdISnlmWlJ0djhxbmFmU0tBMlNMd0ZzUG1pOUhwMUlHel9PbGdiRTNHbFBrLVdCd2R5U1EybEIxcXNzN1Z4b2c1LVVtQms5UUhJNmFYNExEbHBXNm9fd3p0ajhfS01BRUllTnpaMmhxci0wRzdNYmVwVG5Ka1lDZWJrOG52UXpkSWV4OWJBUmMwUmpSbGR4ZEFUeEFZajlxdE9IZEFDVHV1cDA0NVczMHlvZjgyekk?oc=5",
-   "source": "Google News DE – Drohnenabwehr",
-   "source_weight": 0.85,
-   "published": "2026-08-31T11:51:50+00:00",
-   "category": "Vorfälle & Lagebild",
-   "categories": [
-    "Vorfälle & Lagebild"
-   ],
-   "vendors": [],
-   "business_tags": [],
-   "signals": [
-    "vorfall"
-   ],
-   "core_terms": [
-    "drohnenabwehr"
-   ],
-   "score_raw": 16.38,
-   "score": 16,
-   "corroboration": 1,
-   "also_in": [],
-   "first_seen": "2026-09-04T12:48:30.255968+00:00",
-   "ai_review": null,
-   "verdict": {
-    "kern": "Vorfälle & Lagebild – kein erkennbarer Bezug zu unseren Schutzobjekten.",
-    "bedeutung": "Kein Handlungsbedarf erkennbar.",
-    "einstufung": "beobachten",
-    "konfidenz": "regelbasiert"
-   },
-   "region": "DACH"
-  },
-  {
-   "id": "4fb96704b254b04c",
-   "title": "Virginia Tech opens counter-drone testing facility",
-   "summary": "Virginia Tech opens counter-drone testing facility NewsAdvance.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdlFReVY5bjBMU1JYZ1ZKMlRRc0R2Z2ZVcFEyXzljOXdWNnVOTWxVU1pUSjk2ZjFnTlFHWUxfTGVHSUwwbWs3N1gwNWY5LU9lVi13clFHS2lWTWxQNnJWdUFCT2t6RDRIYmNEWDVNeFV4OGFEWnAxZ0dnd0xobVpaRDRydlIwUDcxX1FGVlFEZGlITEE4YWpCb1pQV1NJRFZ6aF81a0dn?oc=5",
-   "source": "Google News EN – Counter-UAS",
-   "source_weight": 0.85,
-   "published": "2026-08-31T11:00:00+00:00",
-   "category": "Sonstiges",
-   "categories": [],
-   "vendors": [],
-   "business_tags": [],
-   "signals": [],
-   "core_terms": [
-    "counter-drone"
-   ],
-   "score_raw": 16.93,
-   "score": 35,
-   "corroboration": 4,
-   "also_in": [],
-   "first_seen": "2026-09-04T12:48:30.556807+00:00",
-   "ai_review": null,
-   "verdict": {
-    "kern": "Sonstiges – kein erkennbarer Bezug zu unseren Schutzobjekten; von 4 Quellen gemeldet.",
-    "bedeutung": "Kein Handlungsbedarf erkennbar.",
-    "einstufung": "beobachten",
-    "konfidenz": "regelbasiert"
-   },
-   "region": "World"
-  },
-  {
-   "id": "48e7bc9d2e0dbfb7",
-   "title": "Robin Radar Systems opens larger Northern Virginia center amid rising U.S. counter-drone demand",
-   "summary": "Robin Radar Systems opens larger Northern Virginia center amid rising U.S. counter-drone demand UAS Magazine",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNURhOWF3dGZOck1HWHhZRFA2cmEyNFpRdE5pM3RleWpMbkFhVjV2VHhib1hQTG5ER1VXT3lYTVpkYkJfNG85RGdCX2hWM2UxVnNadGMwME52VnpyV2pWVUpLSUc2MERzZFdBQ0c0ZFN6akFoelVSR2pETjVuVW40UUN1aE1fN0owUGljemRqMDkzSlNUM2JPc21hZEljU1ZsTi14WVdMOUNrdDBIS1hhUV9vajByZ1hycUdWLVlPZ00yTmpq?oc=5",
-   "source": "Google News EN – C-UAS contracts",
-   "source_weight": 0.9,
-   "published": "2026-08-31T07:00:00+00:00",
-   "category": "Technologie & Produkte",
-   "region": "World",
-   "categories": [
-    "Technologie & Produkte"
-   ],
-   "vendors": [
-    "Robin Radar"
-   ],
-   "business_tags": [],
-   "signals": [
-    "radar"
-   ],
-   "core_terms": [
-    "counter-drone"
-   ],
-   "score_raw": 24.99,
-   "score": 25,
-   "corroboration": 1,
-   "also_in": [],
-   "first_seen": "2026-09-10T09:43:33.038930+00:00",
-   "ai_review": null,
-   "verdict": {
-    "kern": "Technologie & Produkte – kein erkennbarer Bezug zu unseren Schutzobjekten; Akteur genannt: Robin Radar.",
-    "bedeutung": "Kein Handlungsbedarf erkennbar.",
-    "einstufung": "beobachten",
-    "konfidenz": "regelbasiert"
-   }
-  },
-  {
-   "id": "721005fb8d63babd",
-   "title": "Drohnenabwehr: Innenminister erwägen Treffen nach Leipzig-Vorfall | Politik",
-   "summary": "Drohnenabwehr: Innenminister erwägen Treffen nach Leipzig-Vorfall | Politik BILD",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVE94RDR6Vld4N21xVVdISnlmWlJ0djhxbmFmU0tBMlNMd0ZzUG1pOUhwMUlHel9PbGdiRTNHbFBrLVdCd2R5U1EybEIxcXNzN1Z4b2c1LVVtQms5UUhJNmFYNExEbHBXNm9fd3p0ajhfS01BRUllTnpaMmhxci0wRzdNYmVwVG5Ka1lDZWJrOG52UXpkSWV4OWJBUmMwUmpSbGR4ZEFUeEFZajlxdE9IZEFDVHV1cDA0NVczMHlvZjgyekk?oc=5",
-   "source": "Google News DE – Beschaffung/Recht",
-   "source_weight": 0.9,
-   "published": "2026-08-31T07:00:00+00:00",
-   "category": "Vorfälle & Lagebild",
-   "region": "DACH",
-   "categories": [
-    "Vorfälle & Lagebild"
-   ],
-   "vendors": [],
-   "business_tags": [],
-   "signals": [
-    "vorfall"
-   ],
-   "core_terms": [
-    "drohnenabwehr"
-   ],
-   "score_raw": 15.27,
-   "score": 15,
-   "corroboration": 1,
-   "also_in": [],
-   "first_seen": "2026-11-02T13:29:27.351527+00:00",
-   "ai_review": null,
-   "verdict": {
-    "kern": "Vorfälle & Lagebild – kein erkennbarer Bezug zu unseren Schutzobjekten.",
-    "bedeutung": "Kein Handlungsbedarf erkennbar.",
-    "einstufung": "beobachten",
-    "konfidenz": "regelbasiert"
-   }
-  },
-  {
-   "id": "0c8b43793352372e",
-   "title": "Drohnenabwehr: Grüne machen Dobrindt Vorwürfe - t-online.de",
-   "summary": "Drohnenabwehr: Grüne machen Dobrindt Vorwürfe t-online.de",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWTBoU2MzQjdUR3RHaWJwaTlDVG56RXVYRHdSRHQ4cG5hQkVLNUNkWHl5WTQ1SnJkcnJveGRyRWY2UnZFOWk0TTVrLUZReUdLblhsRjJoX3MtaDFDWFBzelhNb0NBRFVWcS1OVzExM3AydG1EcE5zQ3lKd0NpdnAyTTJrX0ZObnByb3NyRXlETXY1LUpIYW1uUEFCYUhXbFlKY0F2U0dUeXFsVnU1bTkyczBkVW1rbkhBYjNNZ0VMTUZmaVBjdmZnRmR4bzc?oc=5",
-   "source": "Google News DE – Drohnenabwehr",
-   "source_weight": 0.85,
-   "published": "2026-08-31T03:03:00+00:00",
-   "category": "Sonstiges",
-   "region": "DACH",
-   "categories": [],
-   "vendors": [],
-   "business_tags": [],
-   "signals": [],
-   "core_terms": [
-    "drohnenabwehr"
-   ],
-   "score_raw": 12.23,
-   "score": 12,
-   "corroboration": 1,
-   "also_in": [],
-   "first_seen": "2026-09-07T16:27:48.376613+00:00",
-   "ai_review": null,
-   "verdict": {
-    "kern": "Sonstiges – kein erkennbarer Bezug zu unseren Schutzobjekten.",
-    "bedeutung": "Kein Handlungsbedarf erkennbar.",
-    "einstufung": "beobachten",
-    "konfidenz": "regelbasiert"
-   }
-  },
-  {
-   "id": "c8f1e65ec596c35c",
-   "title": "Drohnenabwehr: Grüne machen Dobrindt Vorwürfe - T-Online",
-   "summary": "Drohnenabwehr: Grüne machen Dobrindt Vorwürfe T-Online",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWTBoU2MzQjdUR3RHaWJwaTlDVG56RXVYRHdSRHQ4cG5hQkVLNUNkWHl5WTQ1SnJkcnJveGRyRWY2UnZFOWk0TTVrLUZReUdLblhsRjJoX3MtaDFDWFBzelhNb0NBRFVWcS1OVzExM3AydG1EcE5zQ3lKd0NpdnAyTTJrX0ZObnByb3NyRXlETXY1LUpIYW1uUEFCYUhXbFlKY0F2U0dUeXFsVnU1bTkyczBkVW1rbkhBYjNNZ0VMTUZmaVBjdmZnRmR4bzc?oc=5",
-   "source": "Google News DE – Drohnenabwehr",
-   "source_weight": 0.85,
-   "published": "2026-08-31T03:03:00+00:00",
-   "category": "Sonstiges",
-   "categories": [],
-   "vendors": [],
-   "business_tags": [],
-   "signals": [],
-   "core_terms": [
-    "drohnenabwehr"
-   ],
-   "score_raw": 10.51,
-   "score": 11,
-   "corroboration": 1,
-   "also_in": [],
-   "first_seen": "2026-09-04T12:48:30.248099+00:00",
-   "ai_review": null,
-   "verdict": {
-    "kern": "Sonstiges – kein erkennbarer Bezug zu unseren Schutzobjekten.",
-    "bedeutung": "Kein Handlungsbedarf erkennbar.",
-    "einstufung": "beobachten",
-    "konfidenz": "regelbasiert"
-   },
-   "region": "DACH"
-  },
-  {
-   "id": "4df35d6ddbae9d13",
-   "title": "Heidelberger Druck: Kooperation mit Skyeton für Drohnenabwehr",
-   "summary": "Heidelberger Druck: Kooperation mit Skyeton für Drohnenabwehr Börse Global",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0N1WHB6MjFGR0dfdUVvQ1RabXlLbU5NXzgtcThuY2xFZC1ZUnNOYzVFTmhDUVVsZ0ZRSjZxS0UxUkZ1czV2ZzA3YjkyM3k1SjZRR0hxYVZCWWZVcjlCcG5fVGFoWUt5ejJ1c1JtTmJxN3lrbFNBSUJkNV81VmhFWUJ3d2s3S3BsNFo5Z2lQSkZ3RVlRWGdwaHB4RnFIdw?oc=5",
-   "source": "Google News DE – Drohnenabwehr",
-   "source_weight": 0.85,
-   "published": "2026-08-31T00:14:19+00:00",
-   "category": "Markt & Unternehmen",
-   "categories": [
-    "Markt & Unternehmen"
-   ],
-   "vendors": [],
-   "business_tags": [],
-   "signals": [
-    "kooperation"
-   ],
-   "core_terms": [
-    "drohnenabwehr"
-   ],
-   "score_raw": 19.58,
-   "score": 20,
-   "corroboration": 1,
-   "also_in": [],
-   "first_seen": "2026-09-04T12:48:30.260826+00:00",
-   "ai_review": null,
-   "verdict": {
-    "kern": "Markt & Unternehmen – kein erkennbarer Bezug zu unseren Schutzobjekten.",
-    "bedeutung": "Kein Handlungsbedarf erkennbar.",
-    "einstufung": "beobachten",
-    "konfidenz": "regelbasiert"
-   },
-   "region": "DACH"
   }
  ],
  "runs": [
-  {
-   "at": "2026-09-21T21:04:06.773153+00:00",
-   "found": 277,
-   "new": 3
-  },
   {
    "at": "2026-09-22T09:58:20.190899+00:00",
    "found": 268,
@@ -112033,10 +111928,23 @@
    "at": "2026-12-28T23:50:52.732844+00:00",
    "found": 221,
    "new": 5
+  },
+  {
+   "at": "2026-12-29T13:31:07.303319+00:00",
+   "found": 99,
+   "new": 5
   }
  ],
- "generated": "2026-12-28T23:50:52.732844+00:00",
+ "generated": "2026-12-29T13:31:07.303319+00:00",
  "problems": [
+  [
+   "Google News DE – Drohnenabwehr",
+   "keine Einträge"
+  ],
+  [
+   "Google News EN – Counter-UAS",
+   "nicht lesbar (SAXParseException)"
+  ],
   [
    "Army Recognition",
    "nicht lesbar (SAXParseException)"
@@ -112055,7 +111963,7 @@
   ],
   [
    "BMI Pressemitteilungen",
-   "nicht lesbar (SAXParseException)"
+   "nicht lesbar (URLError)"
   ],
   [
    "EU Kommission – Home Affairs",
